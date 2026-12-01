@@ -152,15 +152,6 @@ Edit CSVs in VS Code, not Excel (Excel can reformat IDs and dates).
 | Parent company that owns clinics/hospitals? | Eligible only with evidence its healthcare delivery operations or facilities were affected. Ownership alone is not enough |
 | Must an incident show service disruption/recovery to be included? | No. If unavailable, code "not reported" |
 
-### Still open
-
-| Question | Status |
-|---|---|
-| Is AI assistance allowed, and must it be disclosed? | Awaiting reply |
-| Is our SHA-256 convention (hex digest, UTF-8 uuid, ascending) correct? | Awaiting reply |
-| Is keeping dataset files out of the repo acceptable? How should the instructor access a private repo? | Awaiting reply |
-| Due dates and presentation slot | Awaiting reply / check Canvas |
-
 ## 8. Workflow rules
 
 - Each person edits only their own year's log file.
