@@ -1,1 +1,2 @@
 year,rank_in_year,uuid,victim,decision,reason,source_url,evidence_type,reviewer,notes
+2022,1,f3ebaca0-3852-5c94-95ad-0c1a0521a160,Ascension St. Vincent's Coastal Cardiology,accepted,eligible: cardiology practice; ransomware confirmed by org statement,https://www.classaction.org/media/coastal-cardiology-data-breach-notice.pdf,org confirmed,CP,Ransomware encrypted information in the practice's legacy system. The active medical record system was unaffected.
