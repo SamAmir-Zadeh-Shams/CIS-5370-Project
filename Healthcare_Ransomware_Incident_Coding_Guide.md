@@ -109,6 +109,14 @@ Use this category to describe what the available sources establish.
 | NOT_REPORTED | Available sources do not discuss the subject |
 | CONFLICTING | Sources provide contradictory information |
 
+### H. Source_URL
+
+Document the URL or URLs used to support the incident's findings.
+
+### I. Supporting_Evidence
+
+Provide a brief explanation of what the sources establish and how they support the incident's coded findings.
+
 **Important distinction:**
 - NOT_REPORTED = No information was found.
 - REPORTED_ABSENT = A source explicitly says it did not happen.
