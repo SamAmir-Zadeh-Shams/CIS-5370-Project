@@ -1,0 +1,25 @@
+incident_no,year,rank_in_year,uuid,victim
+1,2020,3,0747a98d-683a-5978-a4c4-8a9325efb5cc,Saint Francis Healthcare System
+2,2020,4,0d33d1d1-93b3-5718-a636-1ad3d624c3b1,Sky Lakes Medical Center
+3,2020,5,65739b44-ba4b-55e6-adcf-9946d0250c58,Brookside Surgery Center
+4,2020,6,8c8bbe06-c660-52ef-a1ce-dcbd703d2d80,Dickingson County Healthcare System
+5,2020,12,0a58bf26-77e9-57c4-afc0-6d0b8f44b657,Alamance Skin Center
+6,2020,14,8134faf2-eaa6-50ab-a694-0ede1aa40e94,Jordan Health Center
+7,2021,3,3fd94ece-1c20-589c-84c7-89e98f469c62,Barlow Respiratory Hospital
+8,2021,5,0a4acd88-393b-5613-8f83-6d8baab57cc7,Clinical Hospital No.1 CF Witting
+9,2021,6,c211f5b3-cac4-555c-8664-bfcfa7d3c4df,Victory Health Partners
+10,2021,8,be725069-3053-53fb-92b4-4a55c8a741ff,Altona Clinic
+11,2021,9,1fbe975f-0fd6-5416-a686-1ab7adfaa5d8,Memorial Health System
+12,2021,11,f34efccd-79c4-5af9-8cb5-4667419bf120,Newberry County Memorial Hospital
+13,2022,1,f3ebaca0-3852-5c94-95ad-0c1a0521a160,Ascension St. Vincent's Coastal Cardiology
+14,2022,2,24a436e5-3906-53e5-a7e4-72b54644c76b,Virginia Mason Franciscan Health
+15,2022,3,ad922c08-7271-57b3-9d9f-eafdb89f28c6,Colosseum Dental
+16,2022,5,1402a8cf-c5f3-5722-81de-919e2fead13f,Immanuel Medical Center
+17,2022,10,4514512c-68a0-5559-9470-9e6c23829964,SERV Behavioral Health System
+18,2022,13,6b1dc55a-b742-57a2-b486-fcaca81bb132,OakBend Medical Center
+19,2023,4,95cbd9a6-5b5c-5a78-a7b9-eed31acb0611,Manchester Memorial and Rockville General Hospital
+20,2023,9,3f6dece3-52cf-5c1a-b303-20aa047d95f7,Hampton-Newport News CSB
+21,2023,10,145bc094-1b32-50c9-93e6-aa696a3d0f23,Methodist Family Health
+22,2023,12,0395a37f-ff4a-59fb-ac03-376b065b9937,Katholische Hospitalvereinigung Ostwestfalen
+23,2023,13,68fba7f4-5532-5463-b668-41f9223add42,Waterbury Health
+24,2023,14,e22c9142-03fe-5f9d-96df-21c9bf4d35ef,Proliance Surgeons
