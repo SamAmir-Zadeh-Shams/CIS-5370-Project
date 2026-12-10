@@ -1,0 +1,5 @@
+# Independent coding comparison
+
+The 2021 review was compared with the original 2021 coding. The 2023 rows were recovered from independent_coding_template.csv. The six populated rows were shifted one column to the left after Organization because the Reviewer field was omitted. The repaired file preserves the codes, sources and evidence without assigning a reviewer name. Confirm with Sam that these are her independent answers before treating the 2023 or combined results as final.
+
+Agreement is exact set equality using extract_codes from analyze_incidents.py. Code order is ignored. Unknown codes are treated as valid recorded decisions, not as missing cells. The comparison covers seven categories per incident. Disagreement explanations describe differences in the submitted records and are not verified adjudications. Matching code sets are copied into Agreed_codes. Disagreement rows have blank Agreed_codes and Guide_change until the two reviewers discuss them and confirm the evidence. Do not overwrite the original coding files until the team agrees on changes. Rerun the analysis if original classifications change.
